@@ -1,3 +1,2 @@
 def suma(a, b):
-    return a -  # error intencional
-
+    return a + b # funcion correcta
